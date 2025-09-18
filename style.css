@@ -1,0 +1,53 @@
+*{
+  margin:0;
+  font-family: arial;
+  border:border-box;
+}
+
+.navbar{
+  height:60px;
+  background-color: #0f1111;
+  display:flex;
+  align-items: center;
+
+}
+.navlogo{
+  height: 50px;
+  width:100px;
+}
+.logo{
+  background-image: url("https://logos-world.net/wp-content/uploads/2020/04/Amazon-Emblem.jpg");
+  height:50px;
+  width:100%;
+  background-size: cover;
+}
+.border{
+  border:2px solid transparent;
+
+}
+.border:hover{
+  border:2px solid white;
+}
+.nav-address{
+  color:white;
+
+}
+.address-icon{
+  display: flex;
+  color: white;
+  align-items: center;
+}
+.add-first{
+  color:#cccccc;
+  font-size: 0.85rem;
+  margin-left: 15px;
+
+}
+
+.add-second{
+  font-size: 1rem;
+  margin-left: 3px;
+  align-items: center;
+
+
+}
